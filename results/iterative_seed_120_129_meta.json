@@ -1,0 +1,19 @@
+{
+  "board_seed_start": 120,
+  "board_seed_end": 129,
+  "target_vp": 10,
+  "T_min": 1,
+  "T_max": 18,
+  "allow_bank_trades": true,
+  "solver_params": {
+    "output_flag": 0,
+    "time_limit_sec": 30,
+    "mip_gap": 0.05,
+    "mip_focus": 1,
+    "solution_limit": 1
+  },
+  "search_order": "descending_T_max_to_T_min",
+  "stop_at_first_nonfeasible_after_feasible": true,
+  "output_summary_csv": "iterative_seed_120_129_summary.csv",
+  "output_horizon_csv": "iterative_seed_120_129_horizon_rows.csv"
+}

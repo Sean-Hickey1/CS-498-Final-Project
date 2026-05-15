@@ -1,0 +1,12 @@
+{
+  "board_seed_start": 120,
+  "board_seed_end": 129,
+  "runs_per_seed": 10,
+  "target_vp": 10,
+  "t_max": 100,
+  "max_new_roads": 2,
+  "max_dev_cards_total": 3,
+  "action_seed_base": 2026,
+  "output_csv": "random_action_seed_120_129_runs10.csv",
+  "output_summary_csv": "random_action_seed_120_129_runs10_summary.csv"
+}

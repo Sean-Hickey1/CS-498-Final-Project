@@ -1,0 +1,9 @@
+{
+  "board_seed_start": 120,
+  "board_seed_end": 129,
+  "target_vp": 10,
+  "t_max": 100,
+  "max_new_roads": 2,
+  "max_dev_cards_total": 3,
+  "output_csv": "greedy_seed_120_129.csv"
+}

@@ -1,0 +1,320 @@
+============================
+Standard 19-Hex Board Summary
+============================
+Board mode: random
+Random seed: 498
+Map attempts before valid start: 1
+Production scale per decision turn: x4.0
+Hex resources by hex id and axial coordinate:
+  Hex  0 at (-2, 0): sheep, token 6, p=0.1389
+  Hex  1 at (-2, 1): sheep, token 8, p=0.1389
+  Hex  2 at (-2, 2): wheat, token 2, p=0.0278
+  Hex  3 at (-1, -1): wheat, token 3, p=0.0556
+  Hex  4 at (-1, 0): ore, token 10, p=0.0833
+  Hex  5 at (-1, 1): sheep, token 11, p=0.0556
+  Hex  6 at (-1, 2): ore, token 10, p=0.0833
+  Hex  7 at (0, -2): wheat, token 4, p=0.0833
+  Hex  8 at (0, -1): wood, token 9, p=0.1111
+  Hex  9 at (0, 0): desert, token -, p=0.0000
+  Hex 10 at (0, 1): sheep, token 8, p=0.1389
+  Hex 11 at (0, 2): wheat, token 11, p=0.0556
+  Hex 12 at (1, -2): wood, token 6, p=0.1389
+  Hex 13 at (1, -1): brick, token 5, p=0.1111
+  Hex 14 at (1, 0): wood, token 12, p=0.0278
+  Hex 15 at (1, 1): brick, token 3, p=0.0556
+  Hex 16 at (2, -2): wood, token 5, p=0.1111
+  Hex 17 at (2, -1): ore, token 9, p=0.1111
+  Hex 18 at (2, 0): brick, token 4, p=0.0833
+
+Initial settlements:
+  Vertex 0: hexes [0, 3, 4], resources ['sheep', 'wheat', 'ore'], tokens [6, 3, 10], total expected yield/decision-turn 1.1111
+  Vertex 29: hexes [8, 12, 13], resources ['wood', 'wood', 'brick'], tokens [9, 6, 5], total expected yield/decision-turn 1.4444
+Initial roads:
+  edge 0 (0, 1)
+  edge 36 (29, 30)
+
+============================
+Single-Run Turn-Minimization Solve
+============================
+Target VP: 5
+Max turns (T): 10
+Solver params: OutputFlag=0, TimeLimit=600, MIPGap=None, MIPGapAbs=0.5, MIPFocus=3, Cuts=None, Presolve=2, SolutionLimit=None
+Set parameter Username
+Set parameter LicenseID to value 2770339
+Academic license - for non-commercial use only - expires 2027-01-27
+
+============================
+Full Catan MILP Solution
+============================
+Solver status: OPTIMAL
+Runtime (s): 59.58
+Target VP: 5
+Max turns: 10
+Bank trades enabled: True
+Production scale per decision turn: x4.0
+First turn reaching target VP: 9
+Incumbent objective (upper bound): 9.0000
+Best objective bound (lower bound): 9.0000
+Absolute objective gap: 0.0000
+
+ Turn: 1
+
+  Build roads: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn resources:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 2.0000
+
+ Turn: 2
+
+  Build roads: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn resources:
+    wood: 2.0000
+    brick: 0.8889
+    wheat: 0.4444
+    sheep: 1.1111
+    ore: 0.6667
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 2.0000
+
+ Turn: 3
+
+  Build roads: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn resources:
+    wood: 3.0000
+    brick: 1.3333
+    wheat: 0.6667
+    sheep: 1.6667
+    ore: 1.0000
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 2.0000
+
+ Turn: 4
+
+  Build roads: edge 10 (1, 6)
+    Connects to prior roads: edge 0 (0, 1)
+    Connects to prior structures: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn resources:
+    wood: 3.0000
+    brick: 0.7778
+    wheat: 0.8889
+    sheep: 2.2222
+    ore: 1.3333
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 2.0000
+
+ Turn: 5
+
+  Build roads: none
+  Build settlements: vertex 6, hexes [1, 4, 5], resources ['sheep', 'ore', 'sheep'], tokens [8, 10, 11]
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 0.5556
+    ore: 0.3333
+  End-of-turn resources:
+    wood: 3.0000
+    brick: 0.2222
+    wheat: 0.1111
+    sheep: 1.7778
+    ore: 1.6667
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 3.0000
+
+ Turn: 6
+
+  Build roads: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 1.3333
+    ore: 0.6667
+  End-of-turn resources:
+    wood: 4.0000
+    brick: 0.6667
+    wheat: 0.3333
+    sheep: 3.1111
+    ore: 2.3333
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 3.0000
+
+ Turn: 7
+
+  Build roads: edge 41 (30, 31)
+    Connects to prior roads: edge 36 (29, 30)
+    Connects to prior structures: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: ['1x wood-> wheat', '1x sheep-> wheat']
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 1.3333
+    ore: 0.6667
+  End-of-turn resources:
+    wood: 0.0000
+    brick: 0.1111
+    wheat: 2.5556
+    sheep: 0.4444
+    ore: 3.0000
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 3.0000
+
+ Turn: 8
+
+  Build roads: none
+  Build settlements: none
+  Build cities: vertex 29, hexes [8, 12, 13], resources ['wood', 'wood', 'brick'], tokens [9, 6, 5]
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 1.0000
+    brick: 0.4444
+    wheat: 0.2222
+    sheep: 1.3333
+    ore: 0.6667
+  End-of-turn resources:
+    wood: 1.0000
+    brick: 0.5556
+    wheat: 0.7778
+    sheep: 1.7778
+    ore: 0.6667
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 4.0000
+
+ Turn: 9
+
+  Build roads: none
+  Build settlements: vertex 31, hexes [9, 13, 14], resources ['desert', 'brick', 'wood'], tokens [None, 5, 12]
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 2.0000
+    brick: 0.8889
+    wheat: 0.2222
+    sheep: 1.3333
+    ore: 0.6667
+  End-of-turn resources:
+    wood: 2.0000
+    brick: 0.4444
+    wheat: 0.0000
+    sheep: 2.1111
+    ore: 1.3333
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 5.0000
+
+ Turn: 10
+
+  Build roads: none
+  Build settlements: none
+  Build cities: none
+  Buy dev cards (all knights): 0
+  Play knight this turn: no
+  Trades: none
+  Production:
+    wood: 2.1111
+    brick: 1.3333
+    wheat: 0.2222
+    sheep: 1.3333
+    ore: 0.6667
+  End-of-turn resources:
+    wood: 4.1111
+    brick: 1.7778
+    wheat: 0.2222
+    sheep: 3.4444
+    ore: 2.0000
+  End-of-turn knight hand: 0
+  Cumulative knights played: 0
+  Largest Army active: no (VP bonus: 0)
+  End-of-turn VP: 5.0000
+
+Final owned state
+  Roads: edge 0 (0, 1), edge 10 (1, 6), edge 36 (29, 30), edge 41 (30, 31)
+  Settlements: [0, 6, 31]
+  Cities: [29]
+  Total dev cards bought (all knights): 0
+  Total knights played: 0
+  Largest Army achieved on turn: not achieved

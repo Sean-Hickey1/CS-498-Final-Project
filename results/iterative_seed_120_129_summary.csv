@@ -1,0 +1,13 @@
+board_seed,map_attempt,feasible_found,best_horizon_current,finish_turn_at_best_horizon,status_at_best_horizon,runtime_at_best_horizon_s,final_vp_at_best_horizon,horizons_tested,total_runtime_across_tested_horizons_s,stopped_reason
+120,1,1,14,14,OPTIMAL,0.7235,10.0000,6,38.4034,Stopped at T=13 with status=TIME_LIMIT; current best is T=14.
+121,1,1,12,12,OPTIMAL,5.9316,10.0000,8,56.5794,Stopped at T=11 with status=TIME_LIMIT; current best is T=12.
+122,1,1,12,12,OPTIMAL,2.5596,10.0000,8,62.2603,Stopped at T=11 with status=TIME_LIMIT; current best is T=12.
+123,1,1,12,12,OPTIMAL,20.9594,10.0000,8,78.9534,Stopped at T=11 with status=TIME_LIMIT; current best is T=12.
+124,1,1,14,14,OPTIMAL,14.6154,10.0000,6,76.9833,Stopped at T=13 with status=TIME_LIMIT; current best is T=14.
+125,1,1,14,14,OPTIMAL,18.2607,10.0000,6,69.2570,Stopped at T=13 with status=TIME_LIMIT; current best is T=14.
+126,1,1,11,11,OPTIMAL,7.9169,10.0000,9,63.5926,Stopped at T=10 with status=TIME_LIMIT; current best is T=11.
+127,1,1,14,14,OPTIMAL,15.8170,10.0000,6,53.5537,Stopped at T=13 with status=TIME_LIMIT; current best is T=14.
+128,1,1,20,20,OPTIMAL,13.52,9970,1,30.0301,Stopped at T=19 with status=TIME_LIMIT; current best is T=20.
+129,1,1,12,12,OPTIMAL,6.1794,10.0000,8,42.8971,Stopped at T=11 with status=TIME_LIMIT; current best is T=12.
+
+# I manually reran 128 because it didn't finish in the highest time horizon I had set (18), so I ran and search and found best is 20.
